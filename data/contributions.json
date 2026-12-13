@@ -1,22 +1,22 @@
 {
   "username": "AVIVASHISHTA29",
-  "generated_at": "2026-12-12T22:01:44Z",
+  "generated_at": "2026-12-13T21:25:08Z",
   "range": {
-    "start": "2025-12-07",
+    "start": "2025-12-14",
+    "end": "2026-12-13"
+  },
+  "total_contributions": 8236,
+  "active_days": 362,
+  "avg_per_active_day": 22.8,
+  "current_streak": {
+    "length": 217,
+    "start": "2026-05-10",
     "end": "2026-12-12"
   },
-  "total_contributions": 8462,
-  "active_days": 368,
-  "avg_per_active_day": 23.0,
-  "current_streak": {
-    "length": 216,
-    "start": "2026-05-10",
-    "end": "2026-12-11"
-  },
   "longest_streak": {
-    "length": 216,
+    "length": 217,
     "start": "2026-05-10",
-    "end": "2026-12-11"
+    "end": "2026-12-12"
   },
   "best_day": {
     "date": "2026-03-07",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 681
+      "total": 454
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 335
+      "total": 336
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-08",
-      "count": 47,
-      "level": 3
-    },
-    {
-      "date": "2025-12-09",
-      "count": 28,
-      "level": 2
-    },
-    {
-      "date": "2025-12-10",
-      "count": 32,
-      "level": 2
-    },
-    {
-      "date": "2025-12-11",
-      "count": 64,
-      "level": 4
-    },
-    {
-      "date": "2025-12-12",
-      "count": 35,
-      "level": 2
-    },
-    {
-      "date": "2025-12-13",
-      "count": 18,
-      "level": 1
-    },
     {
       "date": "2025-12-14",
       "count": 2,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-12-12",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0
     }
